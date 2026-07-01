@@ -1,11 +1,11 @@
  🗂️ File Organizer - Python
 
-Le problème** : Dossier en bazar total. PDF, JPG, MP3 partout.  
-La solution** : 1 script. 1 double-clic. Tout est trié.
+Le problème : Dossier en bazar total. PDF, JPG, MP3 partout.  
+La solution : 1 script. 1 double-clic. Tout est trié.
 
 Features
 - 100% Portable : Marche sur C:, D:, E: sans changer le code.
-- Auto-Detection** : Trie le dossier où se trouve le script.
+- Auto-Detection : Trie le dossier où se trouve le script.
 - Anti-Bug : Dossier `AUTRES' pour tout le reste.
 
 How to Use
